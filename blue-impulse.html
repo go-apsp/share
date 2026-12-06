@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ブルーインパルスが三重を一周！｜12月20日（日）飛行ルートマップ</title>
+<meta name="description" content="2026年12月20日（日）、三重県誕生150周年でブルーインパルスが県内を一周。松阪12:20ごろスタート、鳥羽13:00ごろから演目。飛行ルートをアニメーションと町ごとの情報で紹介します。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ブルーインパルスが三重を一周！｜12月20日（日）飛行ルートマップ">
+<meta property="og:description" content="12月20日（日）12:20ごろ松阪スタート→鳥羽で演目。9つの町の上空をスモークで飛行。ルートを飛ばして見られます。">
+<meta property="og:url" content="https://go-apsp.github.io/share/blue-impulse.html">
+<meta property="og:image" content="https://go-apsp.github.io/share/ogp-blue-impulse.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ブルーインパルスが三重を一周！｜12月20日（日）">
+<meta name="twitter:description" content="松阪12:20ごろスタート、鳥羽13:00ごろから演目飛行。飛行ルートマップ（アニメーション付き）。">
+<meta name="twitter:image" content="https://go-apsp.github.io/share/ogp-blue-impulse.jpg">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: sans-serif; color:#1a202c; background: linear-gradient(180deg,#bfe3ff 0%,#e8f4ff 260px,#f7fafc 100%); }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 20px 14px 40px; }
+  h1 { font-size: 26px; margin: 6px 0 4px; line-height:1.35; }
+  .sub { font-size: 16px; color:#4a5568; margin-bottom: 14px; }
+  .card { background:#fff; border:1px solid #dbe7f3; border-radius:14px; padding:14px; box-shadow: 0 2px 10px rgba(30,80,140,.08); margin-bottom:14px; }
+  .big-facts { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+  .fact { flex:1 1 150px; background:#2b6cb0; color:#fff; border-radius:12px; padding:10px 12px; }
+  .fact .k { font-size:13px; opacity:.85; }
+  .fact .v { font-size:20px; font-weight:800; margin-top:2px; }
+  .fact.red { background:#c53030; }
+  .fact.gray { background:#4a5568; }
+  button.act { min-height:52px; font-size:17px; font-weight:700; border-radius:10px; border:1px solid #cbd5e0; cursor:pointer; }
+  #biplay { flex:1; background:#2b6cb0; color:#fff; border-color:#2b6cb0; }
+  #bireset { padding:0 16px; background:#fff; color:#1a202c; }
+  #biinfo { min-height:96px; }
+  #biinfo .t { font-size:19px; font-weight:800; }
+  #biinfo .s { font-size:15px; color:#4a5568; font-weight:600; }
+  #biinfo .b { font-size:16px; line-height:1.7; margin-top:5px; }
+  ul.notes { font-size:15.5px; line-height:1.85; padding-left:20px; margin:6px 0; }
+  .share { display:flex; gap:10px; flex-wrap:wrap; }
+  .share a, .share button { flex:1 1 140px; min-height:52px; display:flex; align-items:center; justify-content:center; font-size:16.5px; font-weight:700; border-radius:10px; text-decoration:none; cursor:pointer; border:1px solid #cbd5e0; background:#fff; color:#1a202c; }
+  .share a.line { background:#06c755; color:#fff; border-color:#06c755; }
+  .share a.x { background:#000; color:#fff; border-color:#000; }
+  .foot { font-size:13.5px; color:#718096; line-height:1.7; margin-top:16px; }
+  .foot a { color:#2b6cb0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>✈️ ブルーインパルスが三重を一周！</h1>
+  <div class="sub">2026年12月20日（日）三重県誕生150周年記念｜<span id="cd">あと14日</span></div>
+
+  <div class="big-facts">
+    <div class="fact"><div class="k">飛行時間（公式）</div><div class="v">12:20〜13:20ごろ</div></div>
+    <div class="fact red"><div class="k">鳥羽で演目（公式）</div><div class="v">13:00ごろ〜約20分</div></div>
+    <div class="fact gray"><div class="k">編隊・スモーク</div><div class="v">6機・白一色</div></div>
+  </div>
+
+  <div class="card">
+    <svg id="bim" viewBox="0 0 360 450" style="width:100%;height:auto;display:block;" role="img" aria-label="ブルーインパルス三重県内飛行ルート図">
+      <path d="M255,25 L300,45 L310,95 L295,140 L300,185 L330,230 L345,275 L320,300 L300,345 L285,395 L240,430 L180,435 L140,405 L120,340 L95,290 L70,240 L55,190 L60,130 L85,80 L140,45 L200,30 Z"
+        fill="#eef4ea" stroke="#c3d4e8" stroke-width="2"/>
+      <text x="318" y="180" font-size="13" fill="#7a8aa0" transform="rotate(90 318 180)">伊勢湾</text>
+      <path id="biroute" d="M205,198 L215,152 L227,108 L257,72 L72,122 L87,168 L150,398 L263,328 L288,285" fill="none" stroke="none"/>
+      <path id="bismoke" d="M205,198 L215,152 L227,108 L257,72 L72,122 L87,168 L150,398 L263,328 L288,285" fill="none" stroke="#c8ccd4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+      <path d="M205,198 L215,152 L227,108 L257,72 L72,122 L87,168 L150,398 L263,328 L288,285" fill="none" stroke="#2b6cb0" stroke-width="1.6" stroke-dasharray="5 6" opacity="0.55"/>
+      <g id="biplane">
+        <circle r="11" fill="#2b6cb0"/>
+        <text y="5.5" text-anchor="middle" font-size="13" fill="#fff">✈</text>
+      </g>
+      <g id="bipoints"></g>
+    </svg>
+    <div style="display:flex;gap:8px;margin-top:10px;">
+      <button class="act" id="biplay">▶ 飛ばしてみる</button>
+      <button class="act" id="bireset">最初から</button>
+    </div>
+    <div style="font-size:14px;color:#4a5568;margin-top:8px;">番号の丸をタップすると、その町の情報が出ます。町ごとの通過時刻は公式には発表されていないため、このページでは公式時刻（松阪・鳥羽）だけを表示しています。</div>
+  </div>
+
+  <div class="card" id="biinfo"></div>
+
+  <div class="card">
+    <div style="font-size:18px;font-weight:800;margin-bottom:4px;">知っておくと安心</div>
+    <ul class="notes">
+      <li>県内25市町を通過します。県は「住んでいる地域やその周辺での観覧」をすすめています。</li>
+      <li>天気が良ければ、10km先からも確認できるそうです。</li>
+      <li>鳥羽の観覧場所は鳥羽中央公園野球場・鳥羽市民体育館芝生エリア・鳥羽高校グラウンドの3か所。周辺に駐車場はないので公共交通機関で。鳥羽駅から無料シャトルバス運行予定。</li>
+      <li>松阪市では当日「みえ松阪マラソン」が開催され、混雑が予想されます。</li>
+      <li>天候などにより、時間・ルートの変更や短縮、中止となる場合があります（延期はありません）。</li>
+      <li>問い合わせ: コールセンター 059-253-1098（当日は7:00〜17:30）</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div style="font-size:18px;font-weight:800;margin-bottom:10px;">シェアする</div>
+    <div class="share">
+      <a class="line" id="shareLine" target="_blank" rel="noopener">LINEで送る</a>
+      <a class="x" id="shareX" target="_blank" rel="noopener">Xでポスト</a>
+      <button id="copyUrl">URLをコピー</button>
+    </div>
+  </div>
+
+  <div class="foot">
+    出典: 三重県・自衛隊三重地方協力本部の公式発表（2026年12月3日・4日）。このページは個人が作った非公式の案内です。最新情報は公式特設ページと公式Xでご確認ください。<br>
+    公式特設ページ: <a href="https://150th.pref.mie.lg.jp/blueimpulse/" target="_blank" rel="noopener">150th.pref.mie.lg.jp/blueimpulse</a>／
+    自衛隊三重地本: <a href="https://www.mod.go.jp/pco/mie/blueimpulse/" target="_blank" rel="noopener">mod.go.jp/pco/mie/blueimpulse</a>／
+    公式X: <a href="https://x.com/mie_blueimpulse" target="_blank" rel="noopener">@mie_blueimpulse</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var PAGE_URL = "https://go-apsp.github.io/share/blue-impulse.html";
+  var SHARE_TEXT = "ブルーインパルスが三重を一周！ 12月20日（日）12:20ごろ松阪スタート→鳥羽で演目。飛行ルートマップ";
+  document.getElementById('shareLine').href = "https://social-plugins.line.me/lineit/share?url=" + encodeURIComponent(PAGE_URL);
+  document.getElementById('shareX').href = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(SHARE_TEXT) + "&url=" + encodeURIComponent(PAGE_URL);
+  document.getElementById('copyUrl').addEventListener('click', function(){
+    var b = this;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(PAGE_URL).then(function(){ b.textContent = "コピーしました ✓"; });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = PAGE_URL; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); b.textContent = "コピーしました ✓"; } catch(e) {}
+      document.body.removeChild(ta);
+    }
+  });
+  // カウントダウン
+  var today = new Date(); today.setHours(0,0,0,0);
+  var d = Math.round((new Date(2026,11,20) - today) / 86400000);
+  document.getElementById('cd').textContent = d > 0 ? ("あと" + d + "日") : (d === 0 ? "今日！" : "");
+
+  var pts=[
+    {n:1,name:"松阪市",spot:"松坂城跡周辺",time:"12:20ごろ スタート",x:205,y:198,info:"12:20ごろ、ここからスモークを使った飛行が始まります（公式）。当日は「みえ松阪マラソン」開催中で、周辺は混雑に注意。"},
+    {n:2,name:"津市",spot:"お城西公園周辺",x:215,y:152,info:"沿岸部を北上して津へ。お城西公園の周辺上空をスモークで通過します。"},
+    {n:3,name:"鈴鹿市",spot:"ダイセーフォレストパーク周辺",x:227,y:108,info:"2023年のF1日本グランプリ以来、3年ぶりに県内の展示飛行が鈴鹿の空に戻ってきます。"},
+    {n:4,name:"四日市市",spot:"中央通り周辺",x:257,y:72,info:"北の端、四日市で折り返し。ここから内陸の伊賀方面へ向かいます。"},
+    {n:5,name:"伊賀市",spot:"城下町周辺",x:72,y:122,info:"伊賀の城下町の上空をスモークで通過します。"},
+    {n:6,name:"名張市",spot:"市街地周辺",x:87,y:168,info:"名張の市街地周辺の上空を6機編隊がスモークで通過します。自宅の近くから空を見上げればOK。"},
+    {n:7,name:"御浜町",spot:"七里御浜周辺",x:150,y:398,info:"県の南の端、七里御浜の上空まで大きく南下します。"},
+    {n:8,name:"志摩市",spot:"英虞湾上空",x:263,y:328,info:"英虞湾の上空をスモークで通過。いよいよ最終地点の鳥羽へ。"},
+    {n:9,name:"鳥羽市",spot:"大明東町周辺",time:"13:00ごろ 演目",x:288,y:285,goal:true,info:"13:00ごろから約20分間、演目飛行が行われます（公式）。観覧場所は鳥羽中央公園野球場・鳥羽市民体育館芝生エリア・鳥羽高校グラウンド。駐車場はないので公共交通で。鳥羽駅から無料シャトルバスあり。約5万人の来場想定です。"}
+  ];
+  var g=document.getElementById('bipoints');
+  var NS='http://www.w3.org/2000/svg';
+  var sel=1;
+  function renderInfo(){
+    var p=pts[sel-1];
+    document.getElementById('biinfo').innerHTML=
+      '<div class="t">'+p.n+'. '+p.name+' <span class="s">'+p.spot+'</span>'+(p.time?' <span style="color:#c53030;">'+p.time+'</span>':'')+'</div>'+
+      '<div class="b">'+p.info+'</div>';
+    var circles=g.querySelectorAll('circle.dot');
+    for(var i=0;i<circles.length;i++){
+      var on=(i===sel-1);
+      circles[i].setAttribute('r', on?'15':'12');
+      circles[i].setAttribute('stroke-width', on?'3.5':'2');
+    }
+  }
+  pts.forEach(function(p){
+    var c=document.createElementNS(NS,'circle');
+    c.setAttribute('cx',p.x); c.setAttribute('cy',p.y); c.setAttribute('r','12');
+    c.setAttribute('class','dot');
+    c.setAttribute('fill', p.goal?'#c53030':'#2b6cb0');
+    c.setAttribute('stroke','#fff'); c.setAttribute('stroke-width','2');
+    c.style.cursor='pointer';
+    var t=document.createElementNS(NS,'text');
+    t.setAttribute('x',p.x); t.setAttribute('y',p.y+4.5); t.setAttribute('text-anchor','middle');
+    t.setAttribute('font-size','12'); t.setAttribute('font-weight','700'); t.setAttribute('fill','#fff');
+    t.textContent=p.n; t.style.cursor='pointer';
+    function pick(){ sel=p.n; renderInfo(); }
+    c.addEventListener('click',pick); t.addEventListener('click',pick);
+    g.appendChild(c); g.appendChild(t);
+    var lb=document.createElementNS(NS,'text');
+    lb.setAttribute('x',p.x+(p.x>200?16:-16)); lb.setAttribute('y',p.y+(p.time?-2:4));
+    lb.setAttribute('text-anchor', p.x>200?'start':'end');
+    lb.setAttribute('font-size','13.5'); lb.setAttribute('font-weight','700');
+    lb.setAttribute('fill','#1a202c');
+    lb.textContent=p.name; g.appendChild(lb);
+    if(p.time){
+      var tm=document.createElementNS(NS,'text');
+      tm.setAttribute('x',p.x+(p.x>200?16:-16)); tm.setAttribute('y',p.y+15);
+      tm.setAttribute('text-anchor', p.x>200?'start':'end');
+      tm.setAttribute('font-size','12.5'); tm.setAttribute('font-weight','700');
+      tm.setAttribute('fill','#c53030');
+      tm.textContent=p.time; g.appendChild(tm);
+    }
+  });
+  renderInfo();
+  var route=document.getElementById('biroute');
+  var smoke=document.getElementById('bismoke');
+  var plane=document.getElementById('biplane');
+  var len=route.getTotalLength();
+  smoke.style.strokeDasharray=len; smoke.style.strokeDashoffset=len;
+  var prog=0, playing=false, last=null, SPEED=0.055;
+  function place(pr){
+    var pt=route.getPointAtLength(pr*len);
+    var pt2=route.getPointAtLength(Math.min(pr*len+2,len));
+    var ang=Math.atan2(pt2.y-pt.y,pt2.x-pt.x)*180/Math.PI;
+    plane.setAttribute('transform','translate('+pt.x+','+pt.y+') rotate('+ang+')');
+    smoke.style.strokeDashoffset=len*(1-pr);
+  }
+  place(0);
+  function tick(ts){
+    if(!playing) return;
+    if(last===null) last=ts;
+    var dt=ts-last; last=ts;
+    prog+=dt*SPEED/1000;
+    if(prog>=1){ prog=1; playing=false; document.getElementById('biplay').textContent='▶ もう一度飛ばす'; }
+    place(prog);
+    if(playing) requestAnimationFrame(tick);
+  }
+  document.getElementById('biplay').addEventListener('click',function(){
+    if(prog>=1) prog=0;
+    playing=!playing; last=null;
+    this.textContent=playing?'⏸ 一時停止':'▶ 飛ばしてみる';
+    if(playing) requestAnimationFrame(tick);
+  });
+  document.getElementById('bireset').addEventListener('click',function(){
+    playing=false; prog=0; last=null; place(0);
+    document.getElementById('biplay').textContent='▶ 飛ばしてみる';
+  });
+})();
+</script>
+</body>
+</html>
