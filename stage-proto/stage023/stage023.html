@@ -2242,15 +2242,22 @@ function next(){
 }
 document.getElementById('player').addEventListener('click', function(){ if(phase !== 'choice') next(); });
 document.getElementById('stage-wrap').addEventListener('click', function(){ if(phase !== 'choice') next(); });
+function initStage(){
+  try {
+    const f = document.getElementById('acoustic');
+    const d = f.contentDocument;
+    const dr = d.getElementById('drawer'); if(dr) dr.style.display = 'none';
+    const a = A(); if(a){ a.setMode('library'); a.setWeather('rain'); return true; }
+  } catch(e){}
+  return false;
+}
 window.addEventListener('load', function(){
   const f = document.getElementById('acoustic');
-  f.addEventListener('load', function(){
-    try {
-      const d = f.contentDocument;
-      const dr = d.getElementById('drawer'); if(dr) dr.style.display = 'none';
-      const a = A(); if(a){ a.setMode('library'); a.setWeather('rain'); }
-    } catch(e){}
-  });
+  f.addEventListener('load', initStage);
+  if(!initStage()){
+    let n = 0;
+    const iv = setInterval(function(){ if(initStage() || ++n > 40) clearInterval(iv); }, 250);
+  }
   show(seq[0]);
 });
 </script>
