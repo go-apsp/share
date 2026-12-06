@@ -287,7 +287,7 @@
     <!-- メインSVGステージ -->
     <svg id="stage-svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
       <defs>
-<clipPath id="jk-art-clip"><ellipse cx="1" cy="-37" rx="31" ry="34"/></clipPath>
+<clipPath id="jk-art-clip"><path d="M-33.8,-6 L-33.8,-38 Q-33.8,-69.8 1,-69.8 Q35.8,-69.8 35.8,-38 L35.8,-6 L12,-6 L7.5,-25 Q1,-19.5 -6.5,-25 L-11,-6 Z"/></clipPath>
 
         <!-- 夕暮れ〜図書室風の柔らかい環境光 -->
         <radialGradient id="warm-sun-glow" cx="76%" cy="22%" r="62%">
@@ -514,7 +514,8 @@
 
             <!-- 上半身（胴体・ブレザー） -->
             <g id="jk-torso-root">
-              <g id="jk-part-torso">
+              <rect id="jk-neck-adj" x="-6" y="0" width="13" height="15" rx="3" fill="url(#skin-grad)"/>
+<g id="jk-part-torso">
                 <g class="svg-fallback">
                   <!-- ブレザー本体 -->
                   <path d="M-16,-8 C-19,-28 -20,-54 -16,-68 L16,-68 C20,-54 19,-28 16,-8 C10,-4 -10,-4 -16,-8 Z" fill="url(#jk-blazer-grad)" stroke="#182033" stroke-width="1.3" />
